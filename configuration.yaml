@@ -53,6 +53,11 @@ influxdb:
       - sensor.solcast_pv_forecast_prognose_aktuelle_stunde
       - sensor.solcast_pv_forecast_prognose_nachste_stunde
       - sensor.solcast_pv_forecast_aktuelle_leistung
+      # Prognose für die EMS-Automationen (E8)
+      - sensor.pv_forecast_current_hour
+      - sensor.pv_forecast_next_2h
+      - sensor.pv_forecast_correction_factor
+      - sensor.pv_forecast_next_2h_corrected
     entity_globs:
       - sensor.*_production
       - sensor.*_consumption

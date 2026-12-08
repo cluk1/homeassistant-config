@@ -1016,7 +1016,7 @@ views:
                     font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.01719)"
                     font-weight: 600
                 - type: state-label
-                  entity: sensor.solcast_pv_forecast_forecast_next_x_hours
+                  entity: sensor.pv_forecast_next_2h_corrected
                   tap_action:
                     action: more-info
                   style:
@@ -2980,7 +2980,7 @@ views:
                     font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.04722)"
                     font-weight: 600
                 - type: state-label
-                  entity: sensor.solcast_pv_forecast_forecast_next_x_hours
+                  entity: sensor.pv_forecast_next_2h_corrected
                   tap_action:
                     action: more-info
                   style:
