@@ -1,0 +1,115 @@
+# Lokal korrigierte PV-Prognose für die EMS-Automationen (Backlog E8).
+#
+# Alle Prognosen liegen hier zu hoch (Verschattung, Hochnebel). Darum wird die Prognose der
+# nächsten 2 h mit dem Verhältnis Ist-Erzeugung / Prognose der vergangenen vollen Stunde
+# skaliert, begrenzt auf 0,2–1,5. Im Rückblick (25.10.–07.12.2026) waren damit 91 % statt 71 %
+# der Entscheidungen „nächste 2 h > 5 kWh“ richtig (Fehlstarts 11 statt 84).
+#
+# Quelle: Open-Meteo Solar Forecast mit ICON-D2 (Horizontdatei open_meteo_horizon.txt).
+# Zum Wechseln der Quelle nur die beiden Sensoren im Abschnitt „Quelle“ anpassen; Einheit kWh.
+template:
+  # ------------------------------------------------------------------ Quelle
+  # Summe der Viertelstundenwerte (Attribut wh_period_15m, Wh) von heute und morgen über das
+  # Zeitfenster; die laufende Viertelstunde zählt anteilig.
+  - sensor:
+      - unique_id: pv_forecast_current_hour
+        default_entity_id: sensor.pv_forecast_current_hour
+        name: PV Prognose aktuelle Stunde
+        icon: mdi:solar-power-variant
+        device_class: energy
+        unit_of_measurement: kWh
+        availability: >
+          {{ state_attr('sensor.pv_prognose_icon_d2_energy_production_today', 'wh_period_15m') is mapping }}
+        state: >
+          {% set t0 = now().replace(minute=0, second=0, microsecond=0) %}
+          {% set t1 = t0 + timedelta(hours=1) %}
+          {% set ns = namespace(wh=0) %}
+          {% for e in ['sensor.pv_prognose_icon_d2_energy_production_today',
+                       'sensor.pv_prognose_icon_d2_energy_production_tomorrow'] %}
+            {% for k, wh in (state_attr(e, 'wh_period_15m') or {}).items() %}
+              {% set s = k if k is datetime else as_datetime(k) %}
+              {% set a = [s, t0] | max %}
+              {% set b = [s + timedelta(minutes=15), t1] | min %}
+              {% if b > a %}{% set ns.wh = ns.wh + wh * (b - a).total_seconds() / 900 %}{% endif %}
+            {% endfor %}
+          {% endfor %}
+          {{ (ns.wh / 1000) | round(3) }}
+
+      - unique_id: pv_forecast_next_2h
+        default_entity_id: sensor.pv_forecast_next_2h
+        name: PV Prognose nächste 2 h
+        icon: mdi:solar-power-variant
+        device_class: energy
+        unit_of_measurement: kWh
+        availability: >
+          {{ state_attr('sensor.pv_prognose_icon_d2_energy_production_today', 'wh_period_15m') is mapping }}
+        state: >
+          {% set t0 = now() %}
+          {% set t1 = t0 + timedelta(hours=2) %}
+          {% set ns = namespace(wh=0) %}
+          {% for e in ['sensor.pv_prognose_icon_d2_energy_production_today',
+                       'sensor.pv_prognose_icon_d2_energy_production_tomorrow'] %}
+            {% for k, wh in (state_attr(e, 'wh_period_15m') or {}).items() %}
+              {% set s = k if k is datetime else as_datetime(k) %}
+              {% set a = [s, t0] | max %}
+              {% set b = [s + timedelta(minutes=15), t1] | min %}
+              {% if b > a %}{% set ns.wh = ns.wh + wh * (b - a).total_seconds() / 900 %}{% endif %}
+            {% endfor %}
+          {% endfor %}
+          {{ (ns.wh / 1000) | round(2) }}
+
+  # ------------------------------------------------------------------ Korrektur
+  # Zu jeder vollen Stunde: Faktor der abgelaufenen Stunde berechnen und Zählerstand sowie
+  # Prognose der neuen Stunde merken (30 s Versatz, damit die Prognose schon umgestellt hat).
+  # Alle Templates sehen in `this` noch die Werte der Vorstunde. Fehlen die Werte oder liegen sie
+  # nicht genau eine Stunde zurück (z. B. nach einem Neustart über die volle Stunde hinweg), gilt
+  # Faktor 1 (= unkorrigierte Prognose). Ebenso, wenn die Prognose der Vorstunde unter 0,3 kWh
+  # lag (früh morgens, abends, nachts).
+  - triggers:
+      - trigger: time_pattern
+        minutes: 0
+        seconds: 30
+    sensor:
+      - unique_id: pv_forecast_correction_factor
+        default_entity_id: sensor.pv_forecast_correction_factor
+        name: PV Prognose Korrekturfaktor
+        icon: mdi:tune-variant
+        state_class: measurement
+        state: >
+          {% set start = this.attributes.get('hour_start') %}
+          {% set e0 = this.attributes.get('energy_start') %}
+          {% set fc = this.attributes.get('forecast_kwh') %}
+          {% set e1 = states('sensor.productionenergy') | float(none) %}
+          {% set age = (as_timestamp(now()) - start) if start is number else none %}
+          {% if e0 is number and fc is number and e1 is not none and fc > 0.3
+                and age is not none and 3300 < age < 3900 %}
+            {{ ([0.2, [1.5, (e1 - e0) / fc] | min] | max) | round(2) }}
+          {% else %}
+            1.0
+          {% endif %}
+        attributes:
+          # Rückblick auf die abgelaufene Stunde (zur Kontrolle in der Historie)
+          actual_kwh_last_hour: >
+            {% set e0 = this.attributes.get('energy_start') %}
+            {% set e1 = states('sensor.productionenergy') | float(none) %}
+            {{ (e1 - e0) | round(2) if e0 is number and e1 is not none else none }}
+          forecast_kwh_last_hour: "{{ this.attributes.get('forecast_kwh') }}"
+          # Merker für die neue Stunde
+          hour_start: "{{ as_timestamp(now()) | round(0) }}"
+          energy_start: "{{ states('sensor.productionenergy') | float(none) }}"
+          forecast_kwh: "{{ states('sensor.pv_forecast_current_hour') | float(none) }}"
+
+  - sensor:
+      - unique_id: pv_forecast_next_2h_corrected
+        default_entity_id: sensor.pv_forecast_next_2h_corrected
+        name: PV Prognose nächste 2 h korrigiert
+        icon: mdi:solar-power-variant
+        device_class: energy
+        unit_of_measurement: kWh
+        availability: "{{ has_value('sensor.pv_forecast_next_2h') }}"
+        state: >
+          {{ (states('sensor.pv_forecast_next_2h') | float
+              * states('sensor.pv_forecast_correction_factor') | float(1)) | round(2) }}
+        attributes:
+          forecast_kwh: "{{ states('sensor.pv_forecast_next_2h') | float(none) }}"
+          factor: "{{ states('sensor.pv_forecast_correction_factor') | float(1) }}"

@@ -2,10 +2,12 @@
 
 ## General Information
 * To increase the rentability of the photovoltaik system it is helpful to increase the internal usage of pv energy instead of supplying this to the grid.
-* Using data from the pv system, the pv forecast and controlling the heat pump, as much pv energy as possible is used internally. The battery state of charge (SoC, `sensor.esssoc`) and the Solcast forecast for the next 2 hours (`sensor.solcast_pv_forecast_forecast_next_x_hours`) are the main inputs.
+* Using data from the pv system, the pv forecast and controlling the heat pump, as much pv energy as possible is used internally. The battery state of charge (SoC, `sensor.esssoc`) and the PV forecast for the next 2 hours are the main inputs.
+* The forecast is the Open-Meteo Solar Forecast (DWD ICON-D2 model, with a horizon file for local shading, [open_meteo_horizon.txt](open_meteo_horizon.txt)) for the next 2 hours, scaled with the ratio of actual production to forecast in the last full hour (limited to 0.2–1.5): `sensor.pv_forecast_next_2h_corrected` in [photovoltaik_forecast_corrected.yaml](packages/photovoltaik/photovoltaik_forecast_corrected.yaml). This corrects shading and fog that the forecast does not see. All surplus stages and the legionella prevention use the corrected forecast; the source can be switched in that file.
 
 ## Prerequisites
-* [Solcast PV Forecast Integration](https://github.com/BJReplay/ha-solcast-solar), updated 5 times a day between sunrise and sunset by [photovoltaik_automation_forecast.yaml](packages/photovoltaik/photovoltaik_automation_forecast.yaml) to stay within the API limit.
+* [Open-Meteo Solar Forecast](https://github.com/rany2/ha-open-meteo-solar-forecast) (HACS) with the model `icon_d2`, entity prefix `sensor.pv_prognose_icon_d2_*`, horizon file `/config/open_meteo_horizon.txt` enabled for all planes.
+* [Solcast PV Forecast Integration](https://github.com/BJReplay/ha-solcast-solar), updated 5 times a day between sunrise and sunset by [photovoltaik_automation_forecast.yaml](packages/photovoltaik/photovoltaik_automation_forecast.yaml) to stay within the API limit; kept as a reference for the forecast comparison.
 
 ## Surplus usage
 The stages build on each other by battery SoC:
