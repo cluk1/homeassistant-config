@@ -16,7 +16,7 @@ views:
                 media_query: "(orientation: landscape)"
             card:
               type: picture-elements
-              image: "/local/dashboard/zentral-quer.svg?v=21b0b15c"
+              image: "/local/dashboard/zentral-quer.svg?v=c4da1234"
               elements:
                 - type: conditional
                   conditions:
@@ -25,15 +25,15 @@ views:
                       above: 0.05
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-pv_battery.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-pv_battery.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "51.17%"
+                        top: "32.80%"
+                        width: "2.89%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -43,15 +43,15 @@ views:
                       above: 30
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-battery.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-battery.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "49.14%"
+                        top: "84.53%"
+                        width: "0.62%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -61,15 +61,15 @@ views:
                       below: -30
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-battery-rev.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-battery-rev.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "49.14%"
+                        top: "84.53%"
+                        width: "0.62%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -79,15 +79,15 @@ views:
                       above: 30
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-grid.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-grid.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "50.16%"
+                        top: "90.53%"
+                        width: "7.66%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -97,15 +97,15 @@ views:
                       below: -30
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-grid-rev.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-grid-rev.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "50.16%"
+                        top: "90.53%"
+                        width: "7.66%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -115,15 +115,15 @@ views:
                       above: 10
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-rearhouse.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-rearhouse.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "50.16%"
+                        top: "47.47%"
+                        width: "18.36%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -133,15 +133,15 @@ views:
                       above: 10
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-flat1.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-flat1.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "44.53%"
+                        top: "62.80%"
+                        width: "2.03%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -151,15 +151,15 @@ views:
                       above: 10
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-flat2.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-flat2.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "44.53%"
+                        top: "50.13%"
+                        width: "2.03%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -169,15 +169,15 @@ views:
                       below: -10
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-flat2-rev.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-flat2-rev.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "44.53%"
+                        top: "50.13%"
+                        width: "2.03%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -187,15 +187,15 @@ views:
                       above: 10
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-flat3.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-flat3.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "44.53%"
+                        top: "37.47%"
+                        width: "2.03%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -205,15 +205,15 @@ views:
                       below: -10
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-flat3-rev.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-flat3-rev.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "44.53%"
+                        top: "37.47%"
+                        width: "2.03%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -223,15 +223,15 @@ views:
                       state: "on"
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-cp1_cable.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-cp1_cable.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "71.88%"
+                        top: "68.27%"
+                        width: "0.62%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -241,15 +241,15 @@ views:
                       state: "on"
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-cp2_cable.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-cp2_cable.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "84.53%"
+                        top: "68.27%"
+                        width: "0.62%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -259,15 +259,15 @@ views:
                       above: 0.05
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-cp1.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-cp1.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "50.16%"
+                        top: "61.33%"
+                        width: "22.34%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -277,15 +277,15 @@ views:
                       above: 0.05
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-cp2.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-cp2.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "50.16%"
+                        top: "61.33%"
+                        width: "35.00%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -295,15 +295,15 @@ views:
                       above: 50
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-heatpump.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-heatpump.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "14.84%"
+                        top: "93.60%"
+                        width: "28.91%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -314,15 +314,15 @@ views:
                       below: 1.5
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hc_flow.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hc_flow.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "27.66%"
+                        top: "37.47%"
+                        width: "0.62%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -333,15 +333,15 @@ views:
                       below: 2.5
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hc_cool.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hc_cool.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "27.66%"
+                        top: "37.47%"
+                        width: "0.62%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -351,15 +351,15 @@ views:
                       state: Warmwasser
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-dhw_load.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-dhw_load.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "29.84%"
+                        top: "80.40%"
+                        width: "4.30%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -371,15 +371,15 @@ views:
                         - Warmwasser
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-heat.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-heat.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "14.84%"
+                        top: "83.73%"
+                        width: "11.25%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -389,15 +389,15 @@ views:
                       state: "Kühlen"
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-heat_cool.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-heat_cool.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "14.84%"
+                        top: "83.73%"
+                        width: "11.25%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -407,15 +407,15 @@ views:
                       above: 5
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-bpv3.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-bpv3.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "14.69%"
+                        top: "38.67%"
+                        width: "1.72%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -425,15 +425,15 @@ views:
                       above: 5
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-bpv1.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-bpv1.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "15.78%"
+                        top: "54.27%"
+                        width: "3.75%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -443,15 +443,15 @@ views:
                       above: 5
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-bpv2.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-bpv2.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "12.81%"
+                        top: "55.47%"
+                        width: "6.72%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -462,7 +462,7 @@ views:
                       below: 5.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-01.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-01.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -481,7 +481,7 @@ views:
                       below: 10.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-02.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-02.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -500,7 +500,7 @@ views:
                       below: 15.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-03.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-03.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -519,7 +519,7 @@ views:
                       below: 20.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-04.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-04.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -538,7 +538,7 @@ views:
                       below: 25.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-05.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-05.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -557,7 +557,7 @@ views:
                       below: 30.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-06.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-06.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -576,7 +576,7 @@ views:
                       below: 35.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-07.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-07.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -595,7 +595,7 @@ views:
                       below: 40.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-08.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-08.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -614,7 +614,7 @@ views:
                       below: 45.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-09.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-09.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -633,7 +633,7 @@ views:
                       below: 50.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-10.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-10.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -652,7 +652,7 @@ views:
                       below: 55.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-11.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-11.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -671,7 +671,7 @@ views:
                       below: 60.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-12.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-12.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -690,7 +690,7 @@ views:
                       below: 65.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-13.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-13.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -709,7 +709,7 @@ views:
                       below: 70.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-14.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-14.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -728,7 +728,7 @@ views:
                       below: 75.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-15.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-15.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -747,7 +747,7 @@ views:
                       below: 80.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-16.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-16.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -766,7 +766,7 @@ views:
                       below: 85.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-17.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-17.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -785,7 +785,7 @@ views:
                       below: 90.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-18.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-18.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -804,7 +804,7 @@ views:
                       below: 95.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-19.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-19.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -823,7 +823,7 @@ views:
                       below: 100.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-quer-hp_modulation-20.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-quer-hp_modulation-20.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -877,7 +877,7 @@ views:
                         color: "#ff7a45"
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.00937)"
                 - type: image
-                  image: "/local/dashboard/zentral-tap.svg?v=21b0b15c"
+                  image: "/local/dashboard/zentral-tap.svg?v=c4da1234"
                   entity: climate.ctlv2_heating_vaillant
                   tap_action:
                     action: more-info
@@ -905,7 +905,7 @@ views:
                         color: "#3ecf8e"
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.00937)"
                 - type: image
-                  image: "/local/dashboard/zentral-tap.svg?v=21b0b15c"
+                  image: "/local/dashboard/zentral-tap.svg?v=c4da1234"
                   entity: automation.heating_power_auto
                   tap_action:
                     action: more-info
@@ -933,7 +933,7 @@ views:
                         color: "#f5c542"
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.00937)"
                 - type: image
-                  image: "/local/dashboard/zentral-tap.svg?v=21b0b15c"
+                  image: "/local/dashboard/zentral-tap.svg?v=c4da1234"
                   entity: input_boolean.heating_overheating_active
                   tap_action:
                     action: more-info
@@ -964,7 +964,7 @@ views:
                         color: "#4ea1ff"
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.00937)"
                 - type: image
-                  image: "/local/dashboard/zentral-tap.svg?v=21b0b15c"
+                  image: "/local/dashboard/zentral-tap.svg?v=c4da1234"
                   entity: climate.ctlv2_cooling_vaillant
                   tap_action:
                     action: more-info
@@ -1722,7 +1722,7 @@ views:
                     font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.00937)"
                     font-weight: 400
                 - type: image
-                  image: "/local/dashboard/zentral-tap.svg?v=21b0b15c"
+                  image: "/local/dashboard/zentral-tap.svg?v=c4da1234"
                   entity: water_heater.ctlv2_hotwater_vaillant
                   tap_action:
                     action: more-info
@@ -1734,6 +1734,40 @@ views:
                     width: "6.56%"
                     height: "16.27%"
                     transform: "none"
+                - type: conditional
+                  conditions:
+                    - entity: switch.stecker_hk
+                      state: "on"
+                  elements:
+                    - type: icon
+                      icon: mdi:power-plug
+                      entity: switch.stecker_hk
+                      tap_action:
+                        action: toggle
+                      hold_action:
+                        action: more-info
+                      style:
+                        left: "42.66%"
+                        top: "79.73%"
+                        color: "#3ecf8e"
+                        --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.01875)"
+                - type: conditional
+                  conditions:
+                    - entity: switch.stecker_hk
+                      state: "off"
+                  elements:
+                    - type: icon
+                      icon: mdi:power-plug-off
+                      entity: switch.stecker_hk
+                      tap_action:
+                        action: toggle
+                      hold_action:
+                        action: more-info
+                      style:
+                        left: "42.66%"
+                        top: "79.73%"
+                        color: "#5d6b78"
+                        --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.01875)"
                 - type: state-label
                   entity: sensor.essdischargepower
                   tap_action:
@@ -1993,7 +2027,7 @@ views:
                 media_query: "(orientation: portrait)"
             card:
               type: picture-elements
-              image: "/local/dashboard/zentral-hoch.svg?v=21b0b15c"
+              image: "/local/dashboard/zentral-hoch.svg?v=c4da1234"
               elements:
                 - type: conditional
                   conditions:
@@ -2002,15 +2036,15 @@ views:
                       above: 0.05
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-pv_battery.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-pv_battery.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "89.72%"
+                        top: "25.00%"
+                        width: "9.17%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2020,15 +2054,15 @@ views:
                       above: 30
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-battery.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-battery.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "82.22%"
+                        top: "50.06%"
+                        width: "3.06%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2038,15 +2072,15 @@ views:
                       below: -30
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-battery-rev.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-battery-rev.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "82.22%"
+                        top: "50.06%"
+                        width: "3.06%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2056,15 +2090,15 @@ views:
                       above: 30
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-grid.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-grid.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "62.22%"
+                        top: "52.61%"
+                        width: "14.03%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2074,15 +2108,15 @@ views:
                       below: -30
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-grid-rev.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-grid-rev.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "62.22%"
+                        top: "52.61%"
+                        width: "14.03%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2092,15 +2126,15 @@ views:
                       above: 10
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-flat1.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-flat1.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "75.83%"
+                        top: "42.39%"
+                        width: "3.61%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2110,15 +2144,15 @@ views:
                       above: 10
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-flat2.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-flat2.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "75.83%"
+                        top: "35.57%"
+                        width: "3.61%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2128,15 +2162,15 @@ views:
                       below: -10
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-flat2-rev.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-flat2-rev.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "75.83%"
+                        top: "35.57%"
+                        width: "3.61%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2146,15 +2180,15 @@ views:
                       above: 10
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-flat3.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-flat3.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "75.83%"
+                        top: "28.52%"
+                        width: "3.61%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2164,15 +2198,15 @@ views:
                       below: -10
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-flat3-rev.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-flat3-rev.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "75.83%"
+                        top: "28.52%"
+                        width: "3.61%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2182,15 +2216,15 @@ views:
                       above: 50
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-heatpump.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-heatpump.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "41.11%"
+                        top: "52.61%"
+                        width: "33.06%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2200,15 +2234,15 @@ views:
                       above: 10
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-rearhouse.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-rearhouse.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "53.61%"
+                        top: "52.61%"
+                        width: "20.56%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2218,15 +2252,15 @@ views:
                       state: "on"
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-cp1_cable.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-cp1_cable.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "24.44%"
+                        top: "86.70%"
+                        width: "1.11%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2236,15 +2270,15 @@ views:
                       state: "on"
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-cp2_cable.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-cp2_cable.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "71.67%"
+                        top: "86.70%"
+                        width: "1.11%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2254,15 +2288,15 @@ views:
                       above: 0.05
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-cp1.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-cp1.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "24.44%"
+                        top: "52.61%"
+                        width: "49.72%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2272,15 +2306,15 @@ views:
                       above: 0.05
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-cp2.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-cp2.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "55.00%"
+                        top: "52.61%"
+                        width: "19.17%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2292,15 +2326,15 @@ views:
                         - Warmwasser
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-heat.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-heat.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "7.78%"
+                        top: "52.61%"
+                        width: "31.11%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2310,15 +2344,15 @@ views:
                       state: "Kühlen"
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-heat_cool.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-heat_cool.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "7.78%"
+                        top: "52.61%"
+                        width: "31.11%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2329,15 +2363,15 @@ views:
                       below: 1.5
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hc_flow.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hc_flow.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "43.33%"
+                        top: "28.18%"
+                        width: "1.11%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2348,15 +2382,15 @@ views:
                       below: 2.5
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hc_cool.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hc_cool.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "43.33%"
+                        top: "28.18%"
+                        width: "1.11%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2366,15 +2400,15 @@ views:
                       state: Warmwasser
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-dhw_load.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-dhw_load.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "48.89%"
+                        top: "50.91%"
+                        width: "7.64%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2384,15 +2418,15 @@ views:
                       above: 5
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-bpv3.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-bpv3.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "10.56%"
+                        top: "29.15%"
+                        width: "8.06%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2402,15 +2436,15 @@ views:
                       above: 5
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-bpv1.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-bpv1.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "10.56%"
+                        top: "36.76%"
+                        width: "8.06%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2420,15 +2454,15 @@ views:
                       above: 5
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-bpv2.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-bpv2.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
                         action: "none"
                       style:
-                        left: 0
-                        top: 0
-                        width: "100%"
+                        left: "10.56%"
+                        top: "37.61%"
+                        width: "8.06%"
                         transform: "none"
                         pointer-events: "none"
                 - type: conditional
@@ -2439,7 +2473,7 @@ views:
                       below: 5.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-01.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-01.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2458,7 +2492,7 @@ views:
                       below: 10.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-02.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-02.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2477,7 +2511,7 @@ views:
                       below: 15.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-03.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-03.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2496,7 +2530,7 @@ views:
                       below: 20.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-04.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-04.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2515,7 +2549,7 @@ views:
                       below: 25.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-05.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-05.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2534,7 +2568,7 @@ views:
                       below: 30.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-06.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-06.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2553,7 +2587,7 @@ views:
                       below: 35.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-07.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-07.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2572,7 +2606,7 @@ views:
                       below: 40.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-08.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-08.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2591,7 +2625,7 @@ views:
                       below: 45.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-09.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-09.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2610,7 +2644,7 @@ views:
                       below: 50.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-10.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-10.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2629,7 +2663,7 @@ views:
                       below: 55.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-11.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-11.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2648,7 +2682,7 @@ views:
                       below: 60.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-12.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-12.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2667,7 +2701,7 @@ views:
                       below: 65.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-13.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-13.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2686,7 +2720,7 @@ views:
                       below: 70.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-14.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-14.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2705,7 +2739,7 @@ views:
                       below: 75.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-15.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-15.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2724,7 +2758,7 @@ views:
                       below: 80.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-16.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-16.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2743,7 +2777,7 @@ views:
                       below: 85.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-17.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-17.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2762,7 +2796,7 @@ views:
                       below: 90.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-18.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-18.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2781,7 +2815,7 @@ views:
                       below: 95.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-19.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-19.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2800,7 +2834,7 @@ views:
                       below: 100.001
                   elements:
                     - type: image
-                      image: "/local/dashboard/zentral-hoch-hp_modulation-20.svg?v=21b0b15c"
+                      image: "/local/dashboard/zentral-hoch-hp_modulation-20.svg?v=c4da1234"
                       tap_action:
                         action: "none"
                       hold_action:
@@ -2854,7 +2888,7 @@ views:
                         color: "#ff7a45"
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.02667)"
                 - type: image
-                  image: "/local/dashboard/zentral-tap.svg?v=21b0b15c"
+                  image: "/local/dashboard/zentral-tap.svg?v=c4da1234"
                   entity: climate.ctlv2_heating_vaillant
                   tap_action:
                     action: more-info
@@ -2882,7 +2916,7 @@ views:
                         color: "#f5c542"
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.02667)"
                 - type: image
-                  image: "/local/dashboard/zentral-tap.svg?v=21b0b15c"
+                  image: "/local/dashboard/zentral-tap.svg?v=c4da1234"
                   entity: input_boolean.heating_overheating_active
                   tap_action:
                     action: more-info
@@ -2910,7 +2944,7 @@ views:
                         color: "#3ecf8e"
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.02667)"
                 - type: image
-                  image: "/local/dashboard/zentral-tap.svg?v=21b0b15c"
+                  image: "/local/dashboard/zentral-tap.svg?v=c4da1234"
                   entity: automation.heating_power_auto
                   tap_action:
                     action: more-info
@@ -2941,7 +2975,7 @@ views:
                         color: "#4ea1ff"
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.02667)"
                 - type: image
-                  image: "/local/dashboard/zentral-tap.svg?v=21b0b15c"
+                  image: "/local/dashboard/zentral-tap.svg?v=c4da1234"
                   entity: climate.ctlv2_cooling_vaillant
                   tap_action:
                     action: more-info
@@ -3699,7 +3733,7 @@ views:
                     font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.03056)"
                     font-weight: 400
                 - type: image
-                  image: "/local/dashboard/zentral-tap.svg?v=21b0b15c"
+                  image: "/local/dashboard/zentral-tap.svg?v=c4da1234"
                   entity: water_heater.ctlv2_hotwater_vaillant
                   tap_action:
                     action: more-info
@@ -3711,6 +3745,40 @@ views:
                     width: "17.50%"
                     height: "8.30%"
                     transform: "none"
+                - type: conditional
+                  conditions:
+                    - entity: switch.stecker_hk
+                      state: "on"
+                  elements:
+                    - type: icon
+                      icon: mdi:power-plug
+                      entity: switch.stecker_hk
+                      tap_action:
+                        action: toggle
+                      hold_action:
+                        action: more-info
+                      style:
+                        left: "79.44%"
+                        top: "54.49%"
+                        color: "#3ecf8e"
+                        --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.04167)"
+                - type: conditional
+                  conditions:
+                    - entity: switch.stecker_hk
+                      state: "off"
+                  elements:
+                    - type: icon
+                      icon: mdi:power-plug-off
+                      entity: switch.stecker_hk
+                      tap_action:
+                        action: toggle
+                      hold_action:
+                        action: more-info
+                      style:
+                        left: "79.44%"
+                        top: "54.49%"
+                        color: "#5d6b78"
+                        --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.04167)"
                 - type: state-label
                   entity: sensor.essdischargepower
                   tap_action:
