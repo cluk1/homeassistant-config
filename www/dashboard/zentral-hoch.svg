@@ -77,6 +77,7 @@
   <rect x="610" y="858" width="80" height="54" rx="8" fill="#1b232d" stroke="#3ecf8e" stroke-opacity=".6" stroke-width="2" />
   <text class="ts" x="316" y="962" text-anchor="middle">Puffer</text>
   <text class="ts" x="443" y="962" text-anchor="middle">Warmwasser</text>
+  <text class="ts" x="572" y="1000" text-anchor="middle">HK</text>
   <text class="ts" x="650" y="962" text-anchor="middle">Batterie</text>
   <rect x="20" y="1088" width="330" height="160" rx="10" class="wall" />
   <circle cx="290" cy="1150" r="42" fill="#1b232c" stroke="#8b98a5" stroke-width="2" />

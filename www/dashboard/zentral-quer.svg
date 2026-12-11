@@ -111,6 +111,8 @@
   <text class="ts" x="452" y="712" text-anchor="middle">Puffer</text>
   <rect x="527" y="622" width="56" height="70" rx="12" fill="url(#ww)" stroke="#3a4652" />
   <text class="ts" x="555" y="712" text-anchor="middle">Warmwasser</text>
+  <text class="ts" x="640" y="680" text-anchor="middle">Stecker HK</text>
+  
   <text class="ts" x="727" y="612" text-anchor="middle">Batterie</text>
   <rect x="701" y="640" width="52" height="48" rx="6" fill="#1b232d" stroke="#3ecf8e" stroke-opacity=".6" stroke-width="2" />
   <rect x="640" y="700" width="100" height="56" rx="4" fill="#1b232d" stroke="#5d6b78" />
