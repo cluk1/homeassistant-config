@@ -35,7 +35,6 @@ recorder:
     entity_globs:
       - sensor.*_spannung*                  # Netzspannungen (openWB, Shelly)
       - sensor.openwb_chargepoint_*_frequenz
-      - sensor.openwb_vehicle_*_datenaktualisierung
       - sensor.internetgatewaydevice*_geschwindigkeit*   # FRITZ!Box-Durchsatz
 
 influxdb:
