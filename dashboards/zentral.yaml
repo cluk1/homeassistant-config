@@ -1921,15 +1921,14 @@ views:
                     font-weight: 600
                 - type: conditional
                   conditions:
-                    - condition: numeric_state
-                      entity: sensor.wallbox_cp1_power
-                      above: 0.05
+                    - entity: binary_sensor.openwb_chargepoint_1_autoladestatus
+                      state: "on"
                   elements:
                     - type: icon
                       icon: mdi:circle
                       tap_action:
                         action: more-info
-                      entity: sensor.wallbox_cp1_power
+                      entity: binary_sensor.openwb_chargepoint_1_autoladestatus
                       style:
                         left: "72.19%"
                         top: "65.07%"
@@ -1937,22 +1936,21 @@ views:
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.00937)"
                 - type: conditional
                   conditions:
-                    - condition: numeric_state
-                      entity: sensor.wallbox_cp2_power
-                      above: 0.05
+                    - entity: binary_sensor.openwb_chargepoint_5_autoladestatus
+                      state: "on"
                   elements:
                     - type: icon
                       icon: mdi:circle
                       tap_action:
                         action: more-info
-                      entity: sensor.wallbox_cp2_power
+                      entity: binary_sensor.openwb_chargepoint_5_autoladestatus
                       style:
                         left: "84.84%"
                         top: "65.07%"
                         color: "#3ecf8e"
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.00937)"
                 - type: state-label
-                  entity: sensor.openwb_vehicle_1_ladung
+                  entity: sensor.openwb_chargepoint_1_ladung
                   tap_action:
                     action: more-info
                   style:
@@ -2006,7 +2004,7 @@ views:
                         color: "#c0c8d0"
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.01375)"
                 - type: state-label
-                  entity: sensor.openwb_vehicle_2_ladung
+                  entity: sensor.openwb_chargepoint_5_ladung
                   tap_action:
                     action: more-info
                   style:
@@ -3970,15 +3968,14 @@ views:
                     font-weight: 600
                 - type: conditional
                   conditions:
-                    - condition: numeric_state
-                      entity: sensor.wallbox_cp1_power
-                      above: 0.05
+                    - entity: binary_sensor.openwb_chargepoint_1_autoladestatus
+                      state: "on"
                   elements:
                     - type: icon
                       icon: mdi:circle
                       tap_action:
                         action: more-info
-                      entity: sensor.wallbox_cp1_power
+                      entity: binary_sensor.openwb_chargepoint_1_autoladestatus
                       style:
                         left: "25.00%"
                         top: "84.89%"
@@ -3986,15 +3983,14 @@ views:
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.02667)"
                 - type: conditional
                   conditions:
-                    - condition: numeric_state
-                      entity: sensor.wallbox_cp2_power
-                      above: 0.05
+                    - entity: binary_sensor.openwb_chargepoint_5_autoladestatus
+                      state: "on"
                   elements:
                     - type: icon
                       icon: mdi:circle
                       tap_action:
                         action: more-info
-                      entity: sensor.wallbox_cp2_power
+                      entity: binary_sensor.openwb_chargepoint_5_autoladestatus
                       style:
                         left: "72.22%"
                         top: "84.89%"
@@ -4016,7 +4012,7 @@ views:
                         color: "#c0c8d0"
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.04583)"
                 - type: state-label
-                  entity: sensor.openwb_vehicle_1_ladung
+                  entity: sensor.openwb_chargepoint_1_ladung
                   tap_action:
                     action: more-info
                   style:
@@ -4070,7 +4066,7 @@ views:
                         color: "#c0c8d0"
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.04583)"
                 - type: state-label
-                  entity: sensor.openwb_vehicle_2_ladung
+                  entity: sensor.openwb_chargepoint_5_ladung
                   tap_action:
                     action: more-info
                   style:
