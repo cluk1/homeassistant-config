@@ -14,7 +14,7 @@ PAIRS=(
 "hmu;EnergyIntegral"
 "hmu;RunDataCompressorSpeed"
 "vr_71;SensorData1"
-"ctlv3;Hc1ActualFlowTempDesired"
+"ctlv3;Hc1FlowTempDesired"
 "ctlv3;Hc1FlowTemp"
 )
 VALUES["5"]=${PAIRS[@]}

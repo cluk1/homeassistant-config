@@ -17,7 +17,7 @@ template:
   # Grenze, bleibt das Band stehen.
   - triggers:
       - trigger: state
-        entity_id: sensor.ebusd_ctlv3_displayedoutsidetemp_value
+        entity_id: sensor.ebusd_ctlv3_outsidetemp_value
       - trigger: state
         entity_id: number.ebusd_ctlv3_hc1summertemplimit_value
       - trigger: homeassistant
@@ -32,7 +32,7 @@ template:
           {% set summer_limit = states('number.ebusd_ctlv3_hc1summertemplimit_value') | float(15) %}
           {% set limits = [-5, 5, summer_limit] %}
           {% set hyst = 0.5 %}
-          {% set t = states('sensor.ebusd_ctlv3_displayedoutsidetemp_value') | float(none) %}
+          {% set t = states('sensor.ebusd_ctlv3_outsidetemp_value') | float(none) %}
           {% set current = this.state if this.state in bands else none %}
           {% if t is none %}
             {{ current if current is not none else 'unknown' }}

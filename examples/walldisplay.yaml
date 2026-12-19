@@ -93,7 +93,7 @@ views:
             type: sensor
             detail: 2
             name: Außentemperatur
-            entity: sensor.ebusd_ctlv3_displayedoutsidetemp_value
+            entity: sensor.ebusd_ctlv3_outsidetemp_value
             grid_options:
               columns: full
               rows: 3

@@ -31,7 +31,7 @@ automation:
           {% endif %}
       - &mild_outside
         condition: numeric_state
-        entity_id: sensor.ebusd_ctlv3_displayedoutsidetemp_value
+        entity_id: sensor.ebusd_ctlv3_outsidetemp_value
         above: 5
       - &daytime
         condition: sun
@@ -49,7 +49,7 @@ automation:
           message: >-
             Heizung aus: Bedarf {{ states('sensor.flats_heating_demand') }} K,
             Wohnungen {{ states('sensor.flats_avg_temperature') }} °C,
-            außen {{ states('sensor.ebusd_ctlv3_displayedoutsidetemp_value') }} °C
+            außen {{ states('sensor.ebusd_ctlv3_outsidetemp_value') }} °C
       - action: script.notify_info
         data:
           name: Heating Power Off
@@ -77,7 +77,7 @@ automation:
           message: >-
             Heizung wieder ein: Bedarf {{ states('sensor.flats_heating_demand') }} K,
             Wohnungen {{ states('sensor.flats_avg_temperature') }} °C,
-            außen {{ states('sensor.ebusd_ctlv3_displayedoutsidetemp_value') }} °C
+            außen {{ states('sensor.ebusd_ctlv3_outsidetemp_value') }} °C
       - action: script.notify_info
         data:
           name: Heating Power Off

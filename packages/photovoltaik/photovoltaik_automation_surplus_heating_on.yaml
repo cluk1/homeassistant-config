@@ -38,7 +38,7 @@ automation:
         before_offset: "-3:00"
         after: sunrise
       - condition: numeric_state
-        entity_id: sensor.ebusd_ctlv3_displayedoutsidetemp_value
+        entity_id: sensor.ebusd_ctlv3_outsidetemp_value
         above: 0
       - condition: state
         entity_id: input_boolean.heating_overheating_active

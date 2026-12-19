@@ -15,12 +15,12 @@ automation:
         entity_id: sensor.hotwater_legio_days_since_lastrun
         above: 21
       - condition: numeric_state
-        entity_id: sensor.ebusd_ctlv3_displayedoutsidetemp_value
+        entity_id: sensor.ebusd_ctlv3_outsidetemp_value
         above: 8
       - condition: or
         conditions:
           - condition: numeric_state
-            entity_id: sensor.ebusd_ctlv3_displayedoutsidetemp_value
+            entity_id: sensor.ebusd_ctlv3_outsidetemp_value
             above: 15
           - condition: and
             conditions:

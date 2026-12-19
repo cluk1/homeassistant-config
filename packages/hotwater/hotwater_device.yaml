@@ -23,10 +23,10 @@ mqtt:
         - "heat"
       mode_command_topic: "ebusd/ctlv3/HwcOpMode/set"
       mode_command_template: >-
-        {% set values = { 'auto':'auto', 'heat':'day', 'off':'off'} %}
+        {% set values = { 'auto':'auto', 'heat':'manual', 'off':'off'} %}
         {{ values[value] if value in values.keys() else 'auto' }}
       mode_state_topic: "ebusd/ctlv3/HwcOpMode"
       mode_state_template: >-
-        {% set values = { 'auto':'auto', 'day':'heat', 'off':'off'} %}
+        {% set values = { 'auto':'auto', 'manual':'heat', 'off':'off'} %}
         {% set val = value_json['value']['value'] %}
         {{ values[val] if val in values.keys() else 'auto' }}

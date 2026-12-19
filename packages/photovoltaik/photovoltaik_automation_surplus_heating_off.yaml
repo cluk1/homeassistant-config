@@ -17,7 +17,7 @@ automation:
         offset: "-1:00"
       - trigger: numeric_state
         entity_id:
-          - sensor.ebusd_ctlv3_displayedoutsidetemp_value
+          - sensor.ebusd_ctlv3_outsidetemp_value
         below: 2
     # Bewusst ohne Bedingung "Heizung global an": die Überheizung muss auch dann
     # sauber enden, wenn die Heizung zwischendurch global ausgeschaltet wurde.

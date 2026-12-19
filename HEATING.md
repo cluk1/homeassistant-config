@@ -20,13 +20,13 @@ Vaillant aroTHERM plus VWL 125
     - --scanconfig
     - --log=all:error
     - --mqtttopic=ebusd
-    - --configpath=/config/ebusd/csvs/1755c15-fixes
-    - --mqttvar=filter-non-circuit=,filter-non-name=^Z2|^Z3|^Hc2|^Hc3,filter-name=status|temp|humidity|yield|count|energy|power|runtime|hours|starts|mode|curve|^load$|^party$|sensor|timer|cop|hwc|hc|cylinder|heating,filter-direction=r|u|^w
+    - --configpath=/config/ebusd/csvs/9c3ed3a-fixes
+    - --mqttvar=filter-non-circuit=,filter-non-name=^Z2|^Z3|^Hc2|^Hc3|^VR92|^StatE|^StatS|^StatF,filter-name=status|temp|humidity|yield|count|energy|power|runtime|hours|starts|mode|curve|^load$|^party$|sensor|timer|cop|hwc|hc|cylinder|heating,filter-direction=r|u|^w
     - --mqttint=/config/ebusd/mqtt-hassio.cfg
   network_device: enh:/dev/serial/by-id/<your ebus adapter>
 ```
 * Own ebusd files are kept in this repo in [ebusd/](ebusd): `mqtt-hassio.cfg` (MQTT integration for HA discovery), `ebus-reader.sh` (called by cron in the SSH addon, runs `readimportant.sh` inside the ebusd container), `readimportant.sh` (actively reads important values every 5/15 minutes and daily), `readall.sh` and `readvaillant.sh` (diagnostics). `deploy.sh` copies them to `/addon_configs/2ad9b828_ebusd/ebusd/`; after a change of `mqtt-hassio.cfg` the ebusd addon has to be restarted.
-* The message definitions (CSV files) are generated from the TypeSpec sources in https://github.com/cluk1/ebusd-configuration (fork of the ebusd configuration, own changes are checked in there). The generated variant in use is `1755c15-fixes` in `/addon_configs/2ad9b828_ebusd/ebusd/csvs/`.
+* The message definitions (CSV files) are generated from the TypeSpec sources in https://github.com/cluk1/ebusd-configuration (fork of the ebusd configuration, own changes are checked in there). The generated variant in use is `9c3ed3a-fixes` in `/addon_configs/2ad9b828_ebusd/ebusd/csvs/`.
 * mqtt Broker running as HA Addon (https://github.com/home-assistant/addons/tree/master/mosquitto) or separate docker container, addon configuration:
 ```
   "logins": [],
@@ -71,18 +71,9 @@ Vaillant aroTHERM plus VWL 125
 * Start the ebusd addon, check if it scans the bus (ebusctl info) and submits messages to mqtt (listen to ebusd/#)
 
 ## Generating the ebusd CSV files
-The CSV files are compiled from the TypeSpec sources with the ebus TypeSpec compiler, running in a docker image:
-```
-FROM node
-
-RUN echo 'export PATH=$PATH:/node/node_modules/.bin' >> /root/.bashrc
-
-RUN mkdir /node && cd /node && npm install @ebusd/ebus-typespec
-WORKDIR /node/src
-```
-* Build the image: `docker build -t ebusd-typelib-compiler:1 .`
-* Compile (in the folder containing the `ebusd-configuration` checkout): `docker run -it --rm -v $(pwd)/ebusd-configuration:/node/src ebusd-typelib-compiler:1 /node/node_modules/.bin/tsp compile ./src`
-* Install (from the `ebusd-configuration` folder, the compiler writes to `dst/`): `rsync -rv --delete dst/ hassio@homeassistant:/addon_configs/2ad9b828_ebusd/ebusd/csvs/1755c15-fixes/`
+The CSV files are compiled from the TypeSpec sources with the ebus TypeSpec compiler, running in a docker container (in the `ebusd-configuration` checkout, branch `9c3ed3a-fixes`). `utils/precheck.sh` also creates the links for devices sharing a definition, e.g. `15.ctlv3.csv` → `15.ctlv2.csv`; ebusd needs that link to recognise the VRC 720/3:
+* Compile: `docker run --rm -v "$(pwd)":/src -w /src node:24 bash -c "npm install --ignore-scripts --no-package-lock && ./utils/precheck.sh"`
+* Install (english variant, `-l` copies the links): `rsync -rlv --delete outcsv/en/ hassio@homeassistant:/addon_configs/2ad9b828_ebusd/ebusd/csvs/9c3ed3a-fixes/`
 * Restart the ebusd addon afterwards.
 
 ## Custom sensors, templates and inputs
@@ -99,7 +90,7 @@ WORKDIR /node/src
 * [Heating curve](packages/heating/heating_automation_heatcurve.yaml) and [flat temperature](packages/heating/heating_automation_publish_flattemp.yaml): publish the heating curve from the input element and the average flat temperature to ebusd/MQTT.
 * Monitoring: [COP below 3](packages/heating/heating_automation_cop.yaml), [flats below 19.5 °C](packages/heating/heating_automation_flats_cold.yaml) (push to admin) and [heat pump overrun](packages/heating/heating_automation_overrun.yaml) (logbook).
 * [Bath window](packages/heating/heating_automation_bath_window.yaml): remembers the bath thermostat state when the window opens during the heating season, turns it off and restores it when the window closes. The [alert](packages/heating/heating_bath_window.yaml) is shown on the tablet dashboard immediately and pushed after 15 minutes, then every 30 minutes.
-* [Automatic heating power control](packages/heating/heating_automation_power_auto.yaml): proportional control of the Vaillant room setpoint (Z1DayTemp): new setpoint = flat setpoint + offset + heating demand, limited to the min/max input values and rounded to 0.5 °C, written only if it differs from the current day setpoint. Runs when the average flat temperature has been stable for 45 minutes, every 30 minutes and right after a PV overheating ends. It pauses while `input_boolean.heating_overheating_active` is on (set by the [PV overheating](EMS.md)); switching the heating globally on or off also ends an overheating. Tests: [tests/test_heating_control.py](tests/test_heating_control.py).
+* [Automatic heating power control](packages/heating/heating_automation_power_auto.yaml): proportional control of the Vaillant room setpoint (Z1ManualTemp): new setpoint = flat setpoint + offset + heating demand, limited to the min/max input values and rounded to 0.5 °C, written only if it differs from the current day setpoint. Runs when the average flat temperature has been stable for 45 minutes, every 30 minutes and right after a PV overheating ends. It pauses while `input_boolean.heating_overheating_active` is on (set by the [PV overheating](EMS.md)); switching the heating globally on or off also ends an overheating. Tests: [tests/test_heating_control.py](tests/test_heating_control.py).
 * [Automatic heating power off](packages/heating/heating_automation_power_off.yaml): Triggered by heating overruns from the heat pump. If the flats are too warm (heating demand below -1.4 K, during a PV overheating already at 0 K or below, i.e. once the flats reached the overheating setpoint), it is mild outside (> 5 °C) and daytime, the heating is turned off and the conditions are checked again every 30 minutes. As soon as one condition no longer holds, heating is turned on again, unless it was switched off globally meanwhile. After a HA restart a recovery automation turns the heating back on, since the waiting loop does not survive a restart.
 
 ## Hotwater Automations

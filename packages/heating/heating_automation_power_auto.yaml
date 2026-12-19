@@ -1,4 +1,4 @@
-# Heizleistung nach Heizbedarf: P-Regler auf den Raumsollwert der Vaillant (Z1DayTemp).
+# Heizleistung nach Heizbedarf: P-Regler auf den Raumsollwert der Vaillant (Z1ManualTemp).
 #
 #   neuer Raumsollwert = Soll + Offset + Heizbedarf, begrenzt auf [Min, Max],
 #                        gerundet auf 0,5 °C (Schrittweite der Vaillant)
