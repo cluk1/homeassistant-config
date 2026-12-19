@@ -13,21 +13,21 @@ automation:
         entity_id: sensor.ebusd_hmu_status00_compressorstate
         state: "off"
       - condition: numeric_state
-        entity_id: sensor.ebusd_ctlv2_hwcstoragetemp_value
+        entity_id: sensor.ebusd_ctlv3_hwcstoragetemp_value
         below: 35
     actions:
       - variables:
-          old_chargehyst: "{{ states('number.ebusd_ctlv2_cylinderchargehyst_value') }}"
+          old_chargehyst: "{{ states('number.ebusd_ctlv3_cylinderchargehyst_value') }}"
       - action: number.set_value
         target:
-          entity_id: number.ebusd_ctlv2_cylinderchargehyst_value
+          entity_id: number.ebusd_ctlv3_cylinderchargehyst_value
         data:
           value: 5
       - delay:
           minutes: 5
       - action: number.set_value
         target:
-          entity_id: number.ebusd_ctlv2_cylinderchargehyst_value
+          entity_id: number.ebusd_ctlv3_cylinderchargehyst_value
         data:
           value: "{{ old_chargehyst }}"
     mode: single

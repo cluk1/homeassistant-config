@@ -10,7 +10,7 @@ automation:
         entity_id: sensor.ebusd_hmu_status00_compressorstate
         to: Hot_Water
       - trigger: state
-        entity_id: climate.ctlv2_cooling_vaillant
+        entity_id: climate.ctlv3_cooling_vaillant
         from: cool
         to: "off"
     conditions: []
@@ -37,11 +37,11 @@ automation:
         entity_id: sensor.ebusd_vr_71_sensordata1_s1_2
         below: 25
       - trigger: state
-        entity_id: climate.ctlv2_cooling_vaillant
+        entity_id: climate.ctlv3_cooling_vaillant
         to: cool
     conditions:
       - condition: state
-        entity_id: climate.ctlv2_cooling_vaillant
+        entity_id: climate.ctlv3_cooling_vaillant
         state: cool
       - condition: numeric_state
         entity_id: sensor.ebusd_vr_71_sensordata1_s1_2

@@ -8,19 +8,19 @@ automation:
     conditions:
       # Heatpump is not running in cooling mode
       - condition: state
-        entity_id: climate.ctlv2_cooling_vaillant
+        entity_id: climate.ctlv3_cooling_vaillant
         state:
           - "off"
       - condition: numeric_state
         entity_id: sensor.hotwater_legio_days_since_lastrun
         above: 21
       - condition: numeric_state
-        entity_id: sensor.ebusd_ctlv2_displayedoutsidetemp_value
+        entity_id: sensor.ebusd_ctlv3_displayedoutsidetemp_value
         above: 8
       - condition: or
         conditions:
           - condition: numeric_state
-            entity_id: sensor.ebusd_ctlv2_displayedoutsidetemp_value
+            entity_id: sensor.ebusd_ctlv3_displayedoutsidetemp_value
             above: 15
           - condition: and
             conditions:
@@ -50,10 +50,10 @@ automation:
           timeout: 150
       - if:
           - condition: numeric_state
-            entity_id: sensor.ebusd_ctlv2_hwcstoragetemp_value
+            entity_id: sensor.ebusd_ctlv3_hwcstoragetemp_value
             below: 60
         then:
           - action: !secret notify_admin
             data:
-              message: Legionellen-Schaltung abgebrochen mit {{ states('sensor.ebusd_ctlv2_hwcstoragetemp_value')}}
+              message: Legionellen-Schaltung abgebrochen mit {{ states('sensor.ebusd_ctlv3_hwcstoragetemp_value')}}
     mode: single

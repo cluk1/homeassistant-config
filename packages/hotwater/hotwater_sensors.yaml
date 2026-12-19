@@ -10,16 +10,16 @@ template:
   # Bänder lückenlos, von kalt nach warm:
   #   icy             < -5 °C
   #   winter          -5 … 5 °C
-  #   transition_low   5 … Sommergrenze (number.ebusd_ctlv2_hc1summertemplimit_value)
+  #   transition_low   5 … Sommergrenze (number.ebusd_ctlv3_hc1summertemplimit_value)
   #   transition_high  ab Sommergrenze
   # Hysterese: ein Bandwechsel passiert erst, wenn die Temperatur die Grenze um
   # mehr als 0,5 K über- bzw. unterschreitet. Pendelt die Außentemperatur um eine
   # Grenze, bleibt das Band stehen.
   - triggers:
       - trigger: state
-        entity_id: sensor.ebusd_ctlv2_displayedoutsidetemp_value
+        entity_id: sensor.ebusd_ctlv3_displayedoutsidetemp_value
       - trigger: state
-        entity_id: number.ebusd_ctlv2_hc1summertemplimit_value
+        entity_id: number.ebusd_ctlv3_hc1summertemplimit_value
       - trigger: homeassistant
         event: start
     sensor:
@@ -29,10 +29,10 @@ template:
         icon: mdi:thermometer-lines
         state: >
           {% set bands = ['icy', 'winter', 'transition_low', 'transition_high'] %}
-          {% set summer_limit = states('number.ebusd_ctlv2_hc1summertemplimit_value') | float(15) %}
+          {% set summer_limit = states('number.ebusd_ctlv3_hc1summertemplimit_value') | float(15) %}
           {% set limits = [-5, 5, summer_limit] %}
           {% set hyst = 0.5 %}
-          {% set t = states('sensor.ebusd_ctlv2_displayedoutsidetemp_value') | float(none) %}
+          {% set t = states('sensor.ebusd_ctlv3_displayedoutsidetemp_value') | float(none) %}
           {% set current = this.state if this.state in bands else none %}
           {% if t is none %}
             {{ current if current is not none else 'unknown' }}

@@ -29,7 +29,7 @@ automation:
     conditions:
       # Heatpump is not running in cooling mode
       - condition: state
-        entity_id: climate.ctlv2_cooling_vaillant
+        entity_id: climate.ctlv3_cooling_vaillant
         state:
           - "off"
       # if PV batterie has at least 70%
@@ -59,7 +59,7 @@ automation:
       - condition: or
         conditions:
           - condition: numeric_state
-            entity_id: water_heater.ctlv2_hotwater_vaillant
+            entity_id: water_heater.ctlv3_hotwater_vaillant
             attribute: current_temperature
             below: 45
           - condition: state
@@ -83,12 +83,12 @@ automation:
       # send out notification on success or failure
       - if:
           - condition: numeric_state
-            entity_id: sensor.ebusd_ctlv2_hwcstoragetemp_value
+            entity_id: sensor.ebusd_ctlv3_hwcstoragetemp_value
             below: 57
         then:
           - action: !secret notify_admin
             data:
               message: >-
                 PV Überschuss WW abgebrochen mit {{
-                states('sensor.ebusd_ctlv2_hwcstoragetemp_value')}}
+                states('sensor.ebusd_ctlv3_hwcstoragetemp_value')}}
     mode: single

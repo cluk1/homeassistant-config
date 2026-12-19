@@ -5,7 +5,7 @@ mqtt:
       unique_id: "vr720-heating"
       device:
         manufacturer: "Vaillant"
-        model: "Ctlv2-Heating"
+        model: "Ctlv3-Heating"
         name: "Vaillant Heizung"
         suggested_area: "Heating"
         identifiers:
@@ -15,18 +15,18 @@ mqtt:
       precision: 0.5
       temp_step: 0.5
       current_temperature_topic: "ha/flats/avgTemp"
-      temperature_command_topic: "ebusd/ctlv2/Z1DayTemp/set"
-      temperature_state_topic: "ebusd/ctlv2/Z1DayTemp"
+      temperature_command_topic: "ebusd/ctlv3/Z1DayTemp/set"
+      temperature_state_topic: "ebusd/ctlv3/Z1DayTemp"
       temperature_state_template: "{{ value_json['value']['value'] }}"
       modes:
         - "off"
         - "auto"
         - "heat"
-      mode_command_topic: "ebusd/ctlv2/Z1OpMode/set"
+      mode_command_topic: "ebusd/ctlv3/Z1OpMode/set"
       mode_command_template: >-
         {% set values = { 'auto':'auto', 'heat':'day', 'off':'off'} %}
         {{ values[value] if value in values.keys() else 'auto' }}
-      mode_state_topic: "ebusd/ctlv2/Z1OpMode"
+      mode_state_topic: "ebusd/ctlv3/Z1OpMode"
       mode_state_template: >-
         {% set values = { 'auto':'auto', 'day':'heat', 'off':'off'} %}
         {% set val = value_json['value']['value'] %}

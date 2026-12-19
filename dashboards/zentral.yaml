@@ -309,7 +309,7 @@ views:
                 - type: conditional
                   conditions:
                     - condition: numeric_state
-                      entity: sensor.ebusd_ctlv2_hc1pumpstatus_value
+                      entity: sensor.ebusd_ctlv3_hc1pumpstatus_value
                       above: 0.5
                       below: 1.5
                   elements:
@@ -328,7 +328,7 @@ views:
                 - type: conditional
                   conditions:
                     - condition: numeric_state
-                      entity: sensor.ebusd_ctlv2_hc1pumpstatus_value
+                      entity: sensor.ebusd_ctlv3_hc1pumpstatus_value
                       above: 1.5
                       below: 2.5
                   elements:
@@ -835,7 +835,7 @@ views:
                         transform: "none"
                         pointer-events: "none"
                 - type: state-label
-                  entity: sensor.ebusd_ctlv2_displayedoutsidetemp_value
+                  entity: sensor.ebusd_ctlv3_displayedoutsidetemp_value
                   tap_action:
                     action: more-info
                   style:
@@ -878,7 +878,7 @@ views:
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.00937)"
                 - type: image
                   image: "/local/dashboard/zentral-tap.svg?v=55415cd7"
-                  entity: climate.ctlv2_heating_vaillant
+                  entity: climate.ctlv3_heating_vaillant
                   tap_action:
                     action: more-info
                   hold_action:
@@ -947,7 +947,7 @@ views:
                     transform: "none"
                 - type: conditional
                   conditions:
-                    - entity: climate.ctlv2_cooling_vaillant
+                    - entity: climate.ctlv3_cooling_vaillant
                       state_not:
                         - "off"
                         - unavailable
@@ -957,7 +957,7 @@ views:
                       icon: mdi:circle
                       tap_action:
                         action: more-info
-                      entity: climate.ctlv2_cooling_vaillant
+                      entity: climate.ctlv3_cooling_vaillant
                       style:
                         left: "2.34%"
                         top: "28.53%"
@@ -965,7 +965,7 @@ views:
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.00937)"
                 - type: image
                   image: "/local/dashboard/zentral-tap.svg?v=55415cd7"
-                  entity: climate.ctlv2_cooling_vaillant
+                  entity: climate.ctlv3_cooling_vaillant
                   tap_action:
                     action: more-info
                   hold_action:
@@ -1056,7 +1056,7 @@ views:
                     font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.01719)"
                     font-weight: 600
                 - type: state-label
-                  entity: climate.ctlv2_heating_vaillant
+                  entity: climate.ctlv3_heating_vaillant
                   attribute: temperature
                   prefix: "Raumsoll "
                   suffix: " °C"
@@ -1666,7 +1666,7 @@ views:
                         font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.00937)"
                         font-weight: 400
                 - type: state-label
-                  entity: sensor.ebusd_ctlv2_hc1flowtemp_value
+                  entity: sensor.ebusd_ctlv3_hc1flowtemp_value
                   tap_action:
                     action: more-info
                   style:
@@ -1679,7 +1679,7 @@ views:
                     font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.01172)"
                     font-weight: 400
                 - type: state-label
-                  entity: sensor.ebusd_ctlv2_hc1actualflowtempdesired_value
+                  entity: sensor.ebusd_ctlv3_hc1actualflowtempdesired_value
                   prefix: "Soll "
                   tap_action:
                     action: more-info
@@ -1733,7 +1733,7 @@ views:
                     font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.01172)"
                     font-weight: 400
                 - type: state-label
-                  entity: sensor.ebusd_ctlv2_hwcstoragetemp_value
+                  entity: sensor.ebusd_ctlv3_hwcstoragetemp_value
                   tap_action:
                     action: more-info
                   style:
@@ -1746,7 +1746,7 @@ views:
                     font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.01172)"
                     font-weight: 400
                 - type: state-label
-                  entity: number.ebusd_ctlv2_hwctempdesired_value
+                  entity: number.ebusd_ctlv3_hwctempdesired_value
                   prefix: "Soll "
                   tap_action:
                     action: more-info
@@ -1761,7 +1761,7 @@ views:
                     font-weight: 400
                 - type: image
                   image: "/local/dashboard/zentral-tap.svg?v=55415cd7"
-                  entity: water_heater.ctlv2_hotwater_vaillant
+                  entity: water_heater.ctlv3_hotwater_vaillant
                   tap_action:
                     action: more-info
                   hold_action:
@@ -2394,7 +2394,7 @@ views:
                 - type: conditional
                   conditions:
                     - condition: numeric_state
-                      entity: sensor.ebusd_ctlv2_hc1pumpstatus_value
+                      entity: sensor.ebusd_ctlv3_hc1pumpstatus_value
                       above: 0.5
                       below: 1.5
                   elements:
@@ -2413,7 +2413,7 @@ views:
                 - type: conditional
                   conditions:
                     - condition: numeric_state
-                      entity: sensor.ebusd_ctlv2_hc1pumpstatus_value
+                      entity: sensor.ebusd_ctlv3_hc1pumpstatus_value
                       above: 1.5
                       below: 2.5
                   elements:
@@ -2882,7 +2882,7 @@ views:
                         transform: "none"
                         pointer-events: "none"
                 - type: state-label
-                  entity: sensor.ebusd_ctlv2_displayedoutsidetemp_value
+                  entity: sensor.ebusd_ctlv3_displayedoutsidetemp_value
                   tap_action:
                     action: more-info
                   style:
@@ -2925,7 +2925,7 @@ views:
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.02667)"
                 - type: image
                   image: "/local/dashboard/zentral-tap.svg?v=55415cd7"
-                  entity: climate.ctlv2_heating_vaillant
+                  entity: climate.ctlv3_heating_vaillant
                   tap_action:
                     action: more-info
                   hold_action:
@@ -2994,7 +2994,7 @@ views:
                     transform: "none"
                 - type: conditional
                   conditions:
-                    - entity: climate.ctlv2_cooling_vaillant
+                    - entity: climate.ctlv3_cooling_vaillant
                       state_not:
                         - "off"
                         - unavailable
@@ -3004,7 +3004,7 @@ views:
                       icon: mdi:circle
                       tap_action:
                         action: more-info
-                      entity: climate.ctlv2_cooling_vaillant
+                      entity: climate.ctlv3_cooling_vaillant
                       style:
                         left: "71.39%"
                         top: "5.00%"
@@ -3012,7 +3012,7 @@ views:
                         --mdc-icon-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.02667)"
                 - type: image
                   image: "/local/dashboard/zentral-tap.svg?v=55415cd7"
-                  entity: climate.ctlv2_cooling_vaillant
+                  entity: climate.ctlv3_cooling_vaillant
                   tap_action:
                     action: more-info
                   hold_action:
@@ -3076,7 +3076,7 @@ views:
                     font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.04722)"
                     font-weight: 600
                 - type: state-label
-                  entity: climate.ctlv2_heating_vaillant
+                  entity: climate.ctlv3_heating_vaillant
                   attribute: temperature
                   prefix: "Raumsoll "
                   suffix: " °C"
@@ -3700,7 +3700,7 @@ views:
                         font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.03056)"
                         font-weight: 400
                 - type: state-label
-                  entity: sensor.ebusd_ctlv2_hc1flowtemp_value
+                  entity: sensor.ebusd_ctlv3_hc1flowtemp_value
                   tap_action:
                     action: more-info
                   style:
@@ -3713,7 +3713,7 @@ views:
                     font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.03611)"
                     font-weight: 400
                 - type: state-label
-                  entity: sensor.ebusd_ctlv2_hc1actualflowtempdesired_value
+                  entity: sensor.ebusd_ctlv3_hc1actualflowtempdesired_value
                   prefix: "Soll "
                   tap_action:
                     action: more-info
@@ -3740,7 +3740,7 @@ views:
                     font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.03611)"
                     font-weight: 400
                 - type: state-label
-                  entity: sensor.ebusd_ctlv2_hwcstoragetemp_value
+                  entity: sensor.ebusd_ctlv3_hwcstoragetemp_value
                   tap_action:
                     action: more-info
                   style:
@@ -3793,7 +3793,7 @@ views:
                     font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.03056)"
                     font-weight: 400
                 - type: state-label
-                  entity: number.ebusd_ctlv2_hwctempdesired_value
+                  entity: number.ebusd_ctlv3_hwctempdesired_value
                   prefix: "Soll "
                   tap_action:
                     action: more-info
@@ -3808,7 +3808,7 @@ views:
                     font-weight: 400
                 - type: image
                   image: "/local/dashboard/zentral-tap.svg?v=55415cd7"
-                  entity: water_heater.ctlv2_hotwater_vaillant
+                  entity: water_heater.ctlv3_hotwater_vaillant
                   tap_action:
                     action: more-info
                   hold_action:

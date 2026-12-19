@@ -31,7 +31,7 @@ automation:
           {% endif %}
       - &mild_outside
         condition: numeric_state
-        entity_id: sensor.ebusd_ctlv2_displayedoutsidetemp_value
+        entity_id: sensor.ebusd_ctlv3_displayedoutsidetemp_value
         above: 5
       - &daytime
         condition: sun
@@ -42,14 +42,14 @@ automation:
     actions:
       - action: climate.set_hvac_mode
         target:
-          entity_id: climate.ctlv2_heating_vaillant
+          entity_id: climate.ctlv3_heating_vaillant
         data:
           hvac_mode: "off"
       - variables:
           message: >-
             Heizung aus: Bedarf {{ states('sensor.flats_heating_demand') }} K,
             Wohnungen {{ states('sensor.flats_avg_temperature') }} °C,
-            außen {{ states('sensor.ebusd_ctlv2_displayedoutsidetemp_value') }} °C
+            außen {{ states('sensor.ebusd_ctlv3_displayedoutsidetemp_value') }} °C
       - action: script.notify_info
         data:
           name: Heating Power Off
@@ -70,14 +70,14 @@ automation:
         state: "on"
       - action: climate.set_hvac_mode
         target:
-          entity_id: climate.ctlv2_heating_vaillant
+          entity_id: climate.ctlv3_heating_vaillant
         data:
           hvac_mode: heat
       - variables:
           message: >-
             Heizung wieder ein: Bedarf {{ states('sensor.flats_heating_demand') }} K,
             Wohnungen {{ states('sensor.flats_avg_temperature') }} °C,
-            außen {{ states('sensor.ebusd_ctlv2_displayedoutsidetemp_value') }} °C
+            außen {{ states('sensor.ebusd_ctlv3_displayedoutsidetemp_value') }} °C
       - action: script.notify_info
         data:
           name: Heating Power Off
@@ -99,16 +99,16 @@ automation:
         state: "on"
     actions:
       # MQTT-Zustand der Heizung abwarten (kommt nach dem Start per ebusd)
-      - wait_template: "{{ states('climate.ctlv2_heating_vaillant') not in ['unknown', 'unavailable'] }}"
+      - wait_template: "{{ states('climate.ctlv3_heating_vaillant') not in ['unknown', 'unavailable'] }}"
         timeout:
           minutes: 10
         continue_on_timeout: false
       - condition: state
-        entity_id: climate.ctlv2_heating_vaillant
+        entity_id: climate.ctlv3_heating_vaillant
         state: "off"
       - action: climate.set_hvac_mode
         target:
-          entity_id: climate.ctlv2_heating_vaillant
+          entity_id: climate.ctlv3_heating_vaillant
         data:
           hvac_mode: heat
       - action: !secret notify_admin

@@ -93,7 +93,7 @@ views:
             type: sensor
             detail: 2
             name: Außentemperatur
-            entity: sensor.ebusd_ctlv2_displayedoutsidetemp_value
+            entity: sensor.ebusd_ctlv3_displayedoutsidetemp_value
             grid_options:
               columns: full
               rows: 3
@@ -103,13 +103,13 @@ views:
                 name: Temperatur Wohnung
               - entity: sensor.flat1_humidity
                 name: Luftfeuchte Wohnung
-              - entity: sensor.ebusd_ctlv2_hc1pumpstatus_value
+              - entity: sensor.ebusd_ctlv3_hc1pumpstatus_value
                 name: Heizung
               - entity: sensor.heatpump_state
                 name: Wärmepumpe
-              - entity: sensor.ebusd_ctlv2_hwcstoragetemp_value
+              - entity: sensor.ebusd_ctlv3_hwcstoragetemp_value
                 name: Warmwasserspeicher
-              - entity: sensor.ebusd_ctlv2_hc1flowtemp_value
+              - entity: sensor.ebusd_ctlv3_hc1flowtemp_value
                 name: Heizungsvorlauf
               - entity: sensor.heatpump_meter_day
                 name: Stromverbrauch heute
