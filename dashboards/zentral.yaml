@@ -1666,7 +1666,7 @@ views:
                         font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.00937)"
                         font-weight: 400
                 - type: state-label
-                  entity: sensor.ebusd_ctlv3_hc1flowtemp_value
+                  entity: sensor.ebusd_vr_71_sensordata1_s2_2
                   tap_action:
                     action: more-info
                   style:
@@ -3700,7 +3700,7 @@ views:
                         font-size: "calc((100vw - var(--mdc-drawer-width, 0px)) * 0.03056)"
                         font-weight: 400
                 - type: state-label
-                  entity: sensor.ebusd_ctlv3_hc1flowtemp_value
+                  entity: sensor.ebusd_vr_71_sensordata1_s2_2
                   tap_action:
                     action: more-info
                   style:
