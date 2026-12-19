@@ -65,5 +65,5 @@ automation:
               message: >-
                 Warmwasser {{ mode }}: {{ settings[mode].setpoint }} °C,
                 Hysterese {{ settings[mode].chargehysteresis }} K, {{ settings[mode].hwcmode }}
-                (außen {{ states('sensor.ebusd_ctlv2_displayedoutsidetemp_value') }} °C)
+                (außen {{ states('sensor.ebusd_ctlv3_displayedoutsidetemp_value') }} °C)
     mode: single

@@ -34,7 +34,7 @@ automation:
       - condition: template
         value_template: >-
           {{ has_value('sensor.flats_heating_demand')
-             and state_attr('climate.ctlv2_heating_vaillant', 'temperature') is not none }}
+             and state_attr('climate.ctlv3_heating_vaillant', 'temperature') is not none }}
     actions:
       - variables:
           temp_offset: "{{ states('input_number.heating_power_auto_offset_temp') | float(0) }}"
@@ -43,7 +43,7 @@ automation:
           ziel_temp: "{{ states('input_number.flat_temperature_setpoint') | float(20) }}"
           heizbedarf: "{{ states('sensor.flats_heating_demand') | float(0) }}"
           # gesetzter Tages-Raumsollwert (nicht der aktuelle, der im Absenkbetrieb abweicht)
-          aktuelle_temp: "{{ state_attr('climate.ctlv2_heating_vaillant', 'temperature') | float(0) }}"
+          aktuelle_temp: "{{ state_attr('climate.ctlv3_heating_vaillant', 'temperature') | float(0) }}"
           neue_temp: >
             {% set roh = ziel_temp + temp_offset + heizbedarf %}
             {% set begrenzt = [[roh, temp_max] | min, temp_min] | max %}
@@ -57,7 +57,7 @@ automation:
             Heizbedarf {{ heizbedarf }} K, Raumsollwert {{ aktuelle_temp }} → {{ neue_temp }} °C
       - action: climate.set_temperature
         target:
-          entity_id: climate.ctlv2_heating_vaillant
+          entity_id: climate.ctlv3_heating_vaillant
         data:
           temperature: "{{ neue_temp }}"
     mode: single

@@ -50,7 +50,7 @@ def power_auto(demand, current=19.0, setpoint=20.0, heating="on", flag="off",
         "input_number.heating_power_auto_offset_temp": offset,
         "input_number.heating_power_auto_min_temp": tmin,
         "input_number.heating_power_auto_max_temp": tmax,
-    }, attrs={"climate.ctlv2_heating_vaillant": {"temperature": current}})
+    }, attrs={"climate.ctlv3_heating_vaillant": {"temperature": current}})
     calls = ha.run(POWER_AUTO)
     if calls is None:
         return None
@@ -85,7 +85,7 @@ class PowerAutoCalculation(unittest.TestCase):
         ha = HA(states={"input_boolean.heating_on_off": "on", FLAG: "off", "sensor.flats_heating_demand": -1.0,
                         "input_number.flat_temperature_setpoint": 20, "input_number.heating_power_auto_offset_temp": 0,
                         "input_number.heating_power_auto_min_temp": 18, "input_number.heating_power_auto_max_temp": 22},
-                attrs={"climate.ctlv2_heating_vaillant": {"temperature": 19.0}})
+                attrs={"climate.ctlv3_heating_vaillant": {"temperature": 19.0}})
         self.assertEqual(ha.run(POWER_AUTO), [])
 
     def test_offset(self):

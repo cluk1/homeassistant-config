@@ -31,16 +31,16 @@ script:
               message: Zirkulation außerhalb der Betriebszeit nicht gestartet
           - stop: außerhalb der Betriebszeit
       - variables:
-          previous_mode: "{{ states('water_heater.ctlv2_hotwater_vaillant') }}"
+          previous_mode: "{{ states('water_heater.ctlv3_hotwater_vaillant') }}"
       - action: water_heater.set_operation_mode
         target:
-          entity_id: water_heater.ctlv2_hotwater_vaillant
+          entity_id: water_heater.ctlv3_hotwater_vaillant
         data:
           operation_mode: heat
       - delay:
           minutes: 5
       - action: water_heater.set_operation_mode
         target:
-          entity_id: water_heater.ctlv2_hotwater_vaillant
+          entity_id: water_heater.ctlv3_hotwater_vaillant
         data:
           operation_mode: "{{ previous_mode if previous_mode in ['off', 'auto', 'heat'] else 'auto' }}"

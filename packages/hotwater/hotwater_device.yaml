@@ -5,27 +5,27 @@ mqtt:
       unique_id: "vr720-hotwater"
       device:
         manufacturer: "Vaillant"
-        model: "Ctlv2-Hotwater"
+        model: "Ctlv3-Hotwater"
         name: "Vaillant Warmwasser"
         suggested_area: "Heating"
         identifiers:
           - !secret hotwater_device_serial
       min_temp: 35
       max_temp: 65
-      current_temperature_topic: "ebusd/ctlv2/HwcStorageTemp"
+      current_temperature_topic: "ebusd/ctlv3/HwcStorageTemp"
       current_temperature_template: "{{ value_json['value']['value'] }}"
-      temperature_command_topic: "ebusd/ctlv2/HwcTempDesired/set"
-      temperature_state_topic: "ebusd/ctlv2/HwcTempDesired"
+      temperature_command_topic: "ebusd/ctlv3/HwcTempDesired/set"
+      temperature_state_topic: "ebusd/ctlv3/HwcTempDesired"
       temperature_state_template: "{{ value_json['value']['value'] }}"
       modes:
         - "off"
         - "auto"
         - "heat"
-      mode_command_topic: "ebusd/ctlv2/HwcOpMode/set"
+      mode_command_topic: "ebusd/ctlv3/HwcOpMode/set"
       mode_command_template: >-
         {% set values = { 'auto':'auto', 'heat':'day', 'off':'off'} %}
         {{ values[value] if value in values.keys() else 'auto' }}
-      mode_state_topic: "ebusd/ctlv2/HwcOpMode"
+      mode_state_topic: "ebusd/ctlv3/HwcOpMode"
       mode_state_template: >-
         {% set values = { 'auto':'auto', 'day':'heat', 'off':'off'} %}
         {% set val = value_json['value']['value'] %}

@@ -5,7 +5,7 @@ automation:
     triggers:
       - trigger: numeric_state
         entity_id:
-          - sensor.ebusd_ctlv2_hwcstoragetemp_value
+          - sensor.ebusd_ctlv3_hwcstoragetemp_value
         for:
           hours: 0
           minutes: 1
@@ -20,5 +20,5 @@ automation:
       - action: script.notify_info
         data:
           name: Hotwater Legio Lastrun
-          message: Legionellen-Temperatur erreicht mit {{ states('sensor.ebusd_ctlv2_hwcstoragetemp_value')}}
+          message: Legionellen-Temperatur erreicht mit {{ states('sensor.ebusd_ctlv3_hwcstoragetemp_value')}}
     mode: single
