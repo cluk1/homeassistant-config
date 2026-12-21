@@ -12,8 +12,9 @@ mqtt:
           - !secret hotwater_device_serial
       min_temp: 35
       max_temp: 65
-      current_temperature_topic: "ebusd/ctlv3/HwcStorageTemp"
-      current_temperature_template: "{{ value_json['value']['value'] }}"
+      # Speichertemperatur vom VR 71 (Fühler S9): gleicher Wert wie HwcStorageTemp, aber öfter aktualisiert
+      current_temperature_topic: "ebusd/vr_71/SensorData2"
+      current_temperature_template: "{{ value_json['s9']['value'] }}"
       temperature_command_topic: "ebusd/ctlv3/HwcTempDesired/set"
       temperature_state_topic: "ebusd/ctlv3/HwcTempDesired"
       temperature_state_template: "{{ value_json['value']['value'] }}"
