@@ -155,6 +155,18 @@ class PowerOffThreshold(unittest.TestCase):
         loop = [s for s in POWER_OFF["actions"] if "repeat" in s][0]["repeat"]["while"]
         self.assertIn(self.TOO_WARM, loop)
 
+    def test_switched_by_power_auto(self):
+        """nur aktiv, solange Heating Power Auto an ist; Ausschalten beendet die Warteschleife sofort"""
+        switch = {"condition": "state", "entity_id": "automation.heating_power_auto", "state": "on"}
+        repeat = [s for s in POWER_OFF["actions"] if "repeat" in s][0]["repeat"]
+        self.assertIn(switch, POWER_OFF["conditions"])
+        self.assertIn(switch, repeat["while"])
+        wait = repeat["sequence"][0]
+        self.assertEqual([(t["entity_id"], t["to"]) for t in wait["wait_for_trigger"]],
+                         [("automation.heating_power_auto", "off")])
+        self.assertEqual(wait["timeout"], {"minutes": 30})
+        self.assertTrue(wait["continue_on_timeout"])
+
 
 class OverheatingCoupling(unittest.TestCase):
     """R1: die Überheizung steuert die Regelung nur noch über den Merker"""
